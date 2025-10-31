@@ -34,9 +34,9 @@ By automating expense tracking, this project simplifies financial monitoring for
 Our Team Name:<br>
 Team ID: NM2025TMID01949<br>
 Team Size: 4<br>
-Team Leader: Rahul Bharathi .S<br>
-Team Member: Paul Simiyon .T<br>
-Team Member: Thiyana Gifty<br>
-Team Member: Sharon Praiselyn .S<br>
+Team Leader:  Jerphin Asmi.S <br>
+Team Member:  Sathya.S<br>
+Team Member: Santhiya.S<br>
+Team Member: Sahaya Kipsy.F<br>
 College: DMI Engineering College , Aralvaimozhi<br>
 Department: Artificial Intelligence and Data Science, (B.Tech)
